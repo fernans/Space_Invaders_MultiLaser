@@ -1,0 +1,6 @@
+<config>
+	<partida tiempo="60" marcianosmax="5" />
+	<jugador sujetar="1" puntos="200" />
+	<marcianos cada="3" normal="5" nervioso="2" puntos="-100" />
+	<disparos cada="2" porcentaje="0.5" puntos="-50" />
+</config>

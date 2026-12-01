@@ -1,0 +1,7 @@
+<config>
+	<partida tiempo="150" marcianosmax="50" debug="false" />
+	<jugador sujetar="1" puntos="200" />
+	<marcianos cada="0.2" normal="30" nervioso="5" puntos="-100" min="0.1" max="0.3" tmin="5" tmax="10" oscx="1.1" oscy="0.5" />
+	<especiales cada="5" normal="30" nervioso="5" puntos="-100" min="0.2" max="0.5" tmin="10" tmax="15" oscx="1.1" oscy="0.5" />
+	<disparos cada="2" porcentaje="0" puntos="-50" />
+</config>

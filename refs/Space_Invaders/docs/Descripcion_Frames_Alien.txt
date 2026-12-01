@@ -1,0 +1,5 @@
+Alien_01_0001.png - Alien Normal
+
+Alien_02_0002.png - Alien excitado para parpadeo y Alien con puntero encima
+
+Alien_01_0003.png a Alien_01_0027.png - Alien explota

@@ -1,0 +1,49 @@
+# ============================================================================
+# Large files (>100 MB) are NOT stored in Git.
+# They are shipped in: Space_Invaders_MultiLaser-assets.zip (GitHub Releases)
+# Extract the ZIP into the repository root, preserving folder structure.
+# ============================================================================
+dev/Juego/SpaceInvaders.fla
+refs/Space_Invaders/SpaceInvaders.fla
+material512/wetransfer-1a73c3.zip
+material512/wetransfer-668d49.zip
+material512/Fondos.rar
+
+# ============================================================================
+# Reference copies of other projects / local backups (must never be published)
+# ============================================================================
+Copia de */
+Backup_old/
+
+# ============================================================================
+# Dependency / VCS directories
+# ============================================================================
+node_modules/
+.git/
+.svn/
+
+# ============================================================================
+# OS / IDE clutter
+# ============================================================================
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
+*.newzip
+.vs/
+.idea/
+*.user
+
+# ============================================================================
+# Local secrets / credentials (never commit)
+# ============================================================================
+.env
+.env.*
+*.env
+credentials*
+*.pem
+*.p12
+*.key
+*.mobileprovision
+.git-credentials
